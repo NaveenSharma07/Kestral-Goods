@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Goods",
+  "description": "Architectural lighting, audio hardware, and desk objects online store with full-stack authentication, transactional checkout, Stripe test-mode payments, reviews, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1278 @@
+{
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "name": "Clara Jensen",
+      "email": "admin@kestrelgoods.com",
+      "passwordHash": "$2b$10$bhrk.fgR9yeUe9LJwiVwd.M7rqzaYOrJDiCErbAfUrIAjKpDrNKbC",
+      "role": "admin",
+      "address": {
+        "fullName": "Clara Jensen",
+        "line1": "420 Mercer Street, Suite 4B",
+        "city": "New York",
+        "state": "NY",
+        "postalCode": "10012",
+        "country": "US",
+        "phone": "+1 212 555 0148"
+      },
+      "isActive": true,
+      "refreshTokenHash": null,
+      "createdAt": "2026-08-21T05:09:11.889Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "usr-cust-1",
+      "name": "Maya Patel",
+      "email": "maya@example.com",
+      "passwordHash": "$2b$10$5OoVxYUepyWxOe1.2b5TQe5hbEYKg7X4ZM8jA5lT/5lvh5LvjZir6",
+      "role": "customer",
+      "address": {
+        "fullName": "Maya Patel",
+        "line1": "1842 NW Flanders St",
+        "line2": "Apt 302",
+        "city": "Portland",
+        "state": "OR",
+        "postalCode": "97209",
+        "country": "US",
+        "phone": "+1 503 555 0192"
+      },
+      "isActive": true,
+      "refreshTokenHash": null,
+      "createdAt": "2026-10-15T05:09:11.889Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "usr-cust-2",
+      "name": "Daniel Brooks",
+      "email": "daniel@example.com",
+      "passwordHash": "$2b$10$5OoVxYUepyWxOe1.2b5TQe5hbEYKg7X4ZM8jA5lT/5lvh5LvjZir6",
+      "role": "customer",
+      "address": {
+        "fullName": "Daniel Brooks",
+        "line1": "734 Lakeview Ave E",
+        "city": "Seattle",
+        "state": "WA",
+        "postalCode": "98102",
+        "country": "US",
+        "phone": "+1 206 555 0134"
+      },
+      "isActive": true,
+      "refreshTokenHash": null,
+      "createdAt": "2026-11-09T05:09:11.889Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-lighting",
+      "name": "Lighting",
+      "slug": "lighting",
+      "description": "Sculptural desk lamps, opal glass sconces, and task luminaires finished in brass and blackened steel.",
+      "image": "/src/assets/images/category_lighting_lamp_1797656511415.jpg",
+      "createdAt": "2026-08-21T05:09:11.889Z"
+    },
+    {
+      "id": "cat-audio",
+      "name": "Audio",
+      "slug": "audio",
+      "description": "Nearfield bookshelf monitors, open-back reference headphones, and acoustic desktop hardware.",
+      "image": "/src/assets/images/category_audio_speaker_1797656508967.jpg",
+      "createdAt": "2026-08-21T05:09:11.889Z"
+    },
+    {
+      "id": "cat-desk",
+      "name": "Desk Objects",
+      "slug": "desk-objects",
+      "description": "Machined aluminum keyboards, turned solid brass instruments, and ceramic studio organizers.",
+      "image": "/src/assets/images/category_desk_objects_1797656511905.jpg",
+      "createdAt": "2026-08-21T05:09:11.889Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prd-l-01",
+      "name": "Soren Opal Table Lamp",
+      "slug": "soren-opal-table-lamp",
+      "description": "Mouth-blown matte opal glass globe perched on a solid brushed brass stem. Warm 2700K dimmable LED diffuser produces even glare-free illumination across worktables and credenzas.",
+      "priceCents": 24800,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg",
+        "/src/assets/images/product_pendant_light_1797656512678.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg"
+      ],
+      "stock": 18,
+      "sku": "KG-LGT-001",
+      "specs": {
+        "Finish": "Brushed Brass / Opal Glass",
+        "Dimensions": "38 cm H × 20 cm Ø",
+        "LightSource": "Integrated 2700K LED, 650 lm",
+        "Cord": "2.1m linen-braided cable"
+      },
+      "featured": true,
+      "avgRating": 5,
+      "reviewCount": 1,
+      "isDeleted": false,
+      "createdAt": "2026-09-25T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-02",
+      "name": "Linden Dome Desk Sconce",
+      "slug": "linden-dome-desk-sconce",
+      "description": "Curved blackened steel arm cradling a frosted acid-etched glass dome shade. Built with a knurled solid brass pivot bolt for subtle directional tilt.",
+      "priceCents": 28500,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/product_pendant_light_1797656512678.jpg",
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg"
+      ],
+      "stock": 3,
+      "sku": "KG-LGT-002",
+      "specs": {
+        "Finish": "Blackened Steel / Frosted Glass",
+        "Dimensions": "34 cm H × 24 cm Ø",
+        "Switch": "Inline rotary dimmer",
+        "Weight": "2.4 kg"
+      },
+      "featured": true,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-10-08T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-03",
+      "name": "Alder Articulated Task Lamp",
+      "slug": "alder-articulated-task-lamp",
+      "description": "Counter-balanced brushed aluminum drafting lamp modeled on mid-century studio fixtures. Three tensioned friction joints hold exact angles without drift.",
+      "priceCents": 31000,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg",
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg"
+      ],
+      "stock": 11,
+      "sku": "KG-LGT-003",
+      "specs": {
+        "Finish": "Raw Anodized Aluminum",
+        "Reach": "62 cm max extension",
+        "Socket": "E26 LED included (CRI 95+)",
+        "Base": "18 cm weighted steel"
+      },
+      "featured": true,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-10-12T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-04",
+      "name": "Verbena Plinth Reading Lamp",
+      "slug": "verbena-plinth-reading-lamp",
+      "description": "Compact bedside and shelf reading luminaire with a travertine-tinted weighted base and soft ambient top diffusion.",
+      "priceCents": 19500,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg",
+        "/src/assets/images/product_pendant_light_1797656512678.jpg"
+      ],
+      "stock": 14,
+      "sku": "KG-LGT-004",
+      "specs": {
+        "Finish": "Warm Brass / Stone Base",
+        "Dimensions": "29 cm H × 14 cm Ø",
+        "CRI": "95+",
+        "Cord": "1.8m fabric cord"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-10-26T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-05",
+      "name": "Mora Linear Monitor Bar",
+      "slug": "mora-linear-monitor-bar",
+      "description": "Asymmetric optics beam warm or neutral task light directly onto your desk surface while keeping zero reflection off matte or glossy displays.",
+      "priceCents": 16500,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/product_pendant_light_1797656512678.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg"
+      ],
+      "stock": 22,
+      "sku": "KG-LGT-005",
+      "specs": {
+        "Material": "Machined Aluminum",
+        "ColorTemp": "2700K–5000K stepless",
+        "Power": "USB-C 5V",
+        "Length": "45 cm"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-10-31T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-06",
+      "name": "Nero Bell Pendant Light",
+      "slug": "nero-bell-pendant-light",
+      "description": "Spun steel pendant luminaire finished in matte graphite lacquer with a softly reflective chalk-white interior canopy.",
+      "priceCents": 22000,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/product_pendant_light_1797656512678.jpg",
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg"
+      ],
+      "stock": 4,
+      "sku": "KG-LGT-006",
+      "specs": {
+        "Finish": "Graphite Lacquer",
+        "Diameter": "32 cm",
+        "Drop": "Up to 2.5m adjustable",
+        "Canopy": "Matching spun steel"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-07T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-07",
+      "name": "Solis Cordless Desk Lantern",
+      "slug": "solis-cordless-desk-lantern",
+      "description": "Rechargeable ambient lantern offering up to 48 hours of low candlelit glow on a single USB-C charge. Built for desks, patios, and reading nooks.",
+      "priceCents": 14200,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg"
+      ],
+      "stock": 26,
+      "sku": "KG-LGT-007",
+      "specs": {
+        "Battery": "48 hr low / 10 hr high",
+        "Dimming": "3-stage capacitive touch",
+        "Finish": "Satin Brass",
+        "WaterRating": "IP44"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-14T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-08",
+      "name": "Cairn Stacked Floor Lamp",
+      "slug": "cairn-stacked-floor-lamp",
+      "description": "Full-height architectural floor lamp featuring twin spun shades and a heavy cast-iron footing with foot-operated brass dimmer.",
+      "priceCents": 54000,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/product_pendant_light_1797656512678.jpg",
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg"
+      ],
+      "stock": 6,
+      "sku": "KG-LGT-008",
+      "specs": {
+        "Height": "154 cm",
+        "Finish": "Matte Black / Opal",
+        "Output": "1100 lm total",
+        "Weight": "9.2 kg"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-21T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-09",
+      "name": "Vesper Brass Picture Sconce",
+      "slug": "vesper-brass-picture-sconce",
+      "description": "Minimal horizontal brass light bar calibrated at CRI 97 to render framed prints, photography, and bookshelf collections accurately.",
+      "priceCents": 18800,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg",
+        "/src/assets/images/product_pendant_light_1797656512678.jpg"
+      ],
+      "stock": 15,
+      "sku": "KG-LGT-009",
+      "specs": {
+        "Length": "48 cm",
+        "CRI": "97",
+        "Finish": "Unlacquered Brass",
+        "Mount": "Hardwired or plug-in kit"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-28T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-10",
+      "name": "Helio Dimmer Globe Bulb Set",
+      "slug": "helio-dimmer-globe-bulb-set",
+      "description": "Pair of porcelain-finish G95 LED globes designed to dim smoothly down to 2200K candle warmth with zero audible hum or flicker.",
+      "priceCents": 4400,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg"
+      ],
+      "stock": 42,
+      "sku": "KG-LGT-010",
+      "specs": {
+        "Quantity": "Set of 2 bulbs",
+        "Base": "E26 Standard",
+        "Wattage": "6W (60W equivalent)",
+        "Lifespan": "25,000 hrs"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-12-05T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-l-11",
+      "name": "Taro Low Bedside Lamp",
+      "slug": "taro-low-bedside-lamp",
+      "description": "Low-profile studio accent lamp built for narrow ledges and nightstands. Emits soft indirect light reflected from its concave dome.",
+      "priceCents": 17500,
+      "categoryId": "cat-lighting",
+      "images": [
+        "/src/assets/images/product_pendant_light_1797656512678.jpg",
+        "/src/assets/images/category_lighting_lamp_1797656511415.jpg"
+      ],
+      "stock": 1,
+      "sku": "KG-LGT-011",
+      "specs": {
+        "Finish": "Powder-coated Slate",
+        "Height": "21 cm",
+        "Bulb": "Warm LED included",
+        "Note": "Limited run final unit"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-12-12T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-01",
+      "name": "Monolith K1 Bookshelf Speaker",
+      "slug": "monolith-k1-bookshelf-speaker",
+      "description": "Active nearfield desktop monitor housed in bead-blasted anodized aluminum with a woven acoustic wool grille. Crisp imaging for focused listening and studio work.",
+      "priceCents": 38900,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/category_audio_speaker_1797656508967.jpg",
+        "/src/assets/images/product_studio_headphones_1797656512217.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg"
+      ],
+      "stock": 14,
+      "sku": "KG-AUD-001",
+      "specs": {
+        "Drivers": "4\" woven woofer + 1\" silk dome",
+        "Amplification": "60W Class-D",
+        "Inputs": "Optical, RCA, USB-C, BT 5.3",
+        "Enclosure": "Anodized Aluminum"
+      },
+      "featured": true,
+      "avgRating": 5,
+      "reviewCount": 1,
+      "isDeleted": false,
+      "createdAt": "2026-09-18T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-02",
+      "name": "Caldera Reference Headphones",
+      "slug": "caldera-reference-headphones",
+      "description": "Open-back planar studio headphones featuring machined stainless hinges, lambskin ear cushions, and detachable braided dual-entry cable.",
+      "priceCents": 32900,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/product_studio_headphones_1797656512217.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg",
+        "/src/assets/images/category_audio_speaker_1797656508967.jpg"
+      ],
+      "stock": 9,
+      "sku": "KG-AUD-002",
+      "specs": {
+        "Impedance": "38 Ohms",
+        "Driver": "50mm neodymium dynamic",
+        "Cable": "1.8m braided 3.5mm + 6.3mm adapter",
+        "Weight": "310 g"
+      },
+      "featured": true,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-10-01T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-03",
+      "name": "Field Radio No. 04",
+      "slug": "field-radio-no-04",
+      "description": "Portable FM/Bluetooth tabletop speaker with weighted knurled tuning dial and 22-hour internal battery.",
+      "priceCents": 19800,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/category_audio_speaker_1797656508967.jpg",
+        "/src/assets/images/product_studio_headphones_1797656512217.jpg"
+      ],
+      "stock": 19,
+      "sku": "KG-AUD-003",
+      "specs": {
+        "Battery": "22 hours",
+        "Connectivity": "FM, Aux-in, Bluetooth 5.3",
+        "Finish": "Graphite / Heather Grey",
+        "Weight": "980 g"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-10-19T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-04",
+      "name": "Vektor Desktop DAC Amp",
+      "slug": "vektor-desktop-dac-amp",
+      "description": "Solid milled aluminum USB-C DAC and balanced headphone amplifier with stepped relay volume attenuator and zero-noise floor.",
+      "priceCents": 21500,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/category_audio_speaker_1797656508967.jpg",
+        "/src/assets/images/category_desk_objects_1797656511905.jpg"
+      ],
+      "stock": 4,
+      "sku": "KG-AUD-004",
+      "specs": {
+        "Chipset": "Dual 32-bit/384kHz DAC",
+        "Output": "4.4mm balanced & 6.35mm SE",
+        "Chassis": "CNC Aluminum",
+        "Gain": "Low / High toggle"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-10-28T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-05",
+      "name": "Hearth Studio Subwoofer",
+      "slug": "hearth-studio-subwoofer",
+      "description": "Compact sealed 6.5-inch powered subwoofer tuned to blend seamlessly beneath the Monolith K1 monitors for tight low-frequency extension.",
+      "priceCents": 42500,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/category_audio_speaker_1797656508967.jpg"
+      ],
+      "stock": 7,
+      "sku": "KG-AUD-005",
+      "specs": {
+        "Response": "32 Hz – 160 Hz",
+        "Power": "120W RMS",
+        "Finish": "Matte Anodized Charcoal",
+        "Crossover": "Continuously variable"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-05T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-06",
+      "name": "Atelier Closed-Back Headphones",
+      "slug": "atelier-closed-back-headphones",
+      "description": "Isolated tracking headphones tailored for noisy studios and travel, retaining natural midrange clarity without fatiguing bass bloom.",
+      "priceCents": 26900,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/product_studio_headphones_1797656512217.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg"
+      ],
+      "stock": 16,
+      "sku": "KG-AUD-006",
+      "specs": {
+        "Isolation": "-24 dB passive",
+        "Impedance": "32 Ohms",
+        "Pads": "Replaceable memory foam",
+        "Case": "Canvas zip pouch included"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-12T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-07",
+      "name": "Plinth Isolation Speaker Stands",
+      "slug": "plinth-isolation-speaker-stands",
+      "description": "Pair of damped steel desktop speaker stands angled at 6 degrees to align tweeter axes directly with seated ear level.",
+      "priceCents": 11800,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/category_audio_speaker_1797656508967.jpg"
+      ],
+      "stock": 20,
+      "sku": "KG-AUD-007",
+      "specs": {
+        "Material": "Powder-coated steel + cork pads",
+        "Tilt": "6 degrees upward",
+        "Pair": "Sold as set of 2",
+        "Load": "Up to 12 kg each"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-19T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-08",
+      "name": "Braided Balanced Audio Cable",
+      "slug": "braided-balanced-audio-cable",
+      "description": "Low-microphonic cotton-braided replacement cable with rhodium-plated locking connectors compatible with Caldera and Atelier series.",
+      "priceCents": 6800,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/product_studio_headphones_1797656512217.jpg"
+      ],
+      "stock": 34,
+      "sku": "KG-AUD-008",
+      "specs": {
+        "Length": "2.0 m",
+        "Termination": "4.4mm Pentaconn to dual 3.5mm",
+        "Conductor": "OFC Copper",
+        "Jacket": "Matte black cotton"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-27T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-09",
+      "name": "Solitude Headphone Stand",
+      "slug": "solitude-headphone-stand",
+      "description": "Weighted steel cradle with curved solid walnut yoke that preserves headband padding geometry over years of daily use.",
+      "priceCents": 8400,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/product_studio_headphones_1797656512217.jpg",
+        "/src/assets/images/category_desk_objects_1797656511905.jpg"
+      ],
+      "stock": 25,
+      "sku": "KG-AUD-009",
+      "specs": {
+        "Height": "27 cm",
+        "Materials": "Walnut / Matte Steel",
+        "Base": "Microsuede non-slip bottom",
+        "Weight": "860 g"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-12-03T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-a-10",
+      "name": "K2 Acoustic Wall Panel Set",
+      "slug": "k2-acoustic-wall-panel-set",
+      "description": "Set of 4 mineral-wool broadband absorption panels wrapped in breathable heather grey wool blend fabric with magnetic wall cleats.",
+      "priceCents": 18500,
+      "categoryId": "cat-audio",
+      "images": [
+        "/src/assets/images/category_audio_speaker_1797656508967.jpg"
+      ],
+      "stock": 10,
+      "sku": "KG-AUD-010",
+      "specs": {
+        "Size": "40 × 40 × 4 cm each",
+        "Quantity": "4 panels",
+        "NRC": "0.85",
+        "Mount": "Hidden aluminum cleat"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-12-10T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-01",
+      "name": "Frame 65 Mechanical Keyboard",
+      "slug": "frame-65-mechanical-keyboard",
+      "description": "Gasket-mounted 65% wireless mechanical keyboard CNC-milled from a solid block of silver bead-blasted aluminum with blank matte PBT keycaps.",
+      "priceCents": 26500,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/category_desk_objects_1797656511905.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg"
+      ],
+      "stock": 12,
+      "sku": "KG-DSK-001",
+      "specs": {
+        "Layout": "65% ANSI",
+        "Switches": "Hot-swap Tactile (lubed)",
+        "Connectivity": "USB-C / Bluetooth 5.1",
+        "Weight": "1.65 kg"
+      },
+      "featured": true,
+      "avgRating": 5,
+      "reviewCount": 1,
+      "isDeleted": false,
+      "createdAt": "2026-09-15T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-02",
+      "name": "Knurled Brass Bolt Pen",
+      "slug": "knurled-brass-bolt-pen",
+      "description": "Precision-turned C360 solid brass bolt-action pen developing a warm individualized patina over months of sketching and note taking.",
+      "priceCents": 8900,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/category_desk_objects_1797656511905.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg"
+      ],
+      "stock": 31,
+      "sku": "KG-DSK-002",
+      "specs": {
+        "Material": "Solid C360 Brass",
+        "Refill": "Parker-style G2 / Gel",
+        "Length": "136 mm",
+        "Weight": "54 g"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-09-29T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-03",
+      "name": "Slate Ceramic Catchall Tray",
+      "slug": "slate-ceramic-catchall-tray",
+      "description": "Wheel-formed stoneware tray glazed in speckled matte slate. Sized neatly for fountain pens, keys, watches, and index cards.",
+      "priceCents": 6400,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/category_desk_objects_1797656511905.jpg"
+      ],
+      "stock": 23,
+      "sku": "KG-DSK-003",
+      "specs": {
+        "Dimensions": "22 × 12 × 2.4 cm",
+        "Material": "High-fire stoneware",
+        "Base": "Unglazed sanded foot",
+        "Origin": "Small-batch kiln"
+      },
+      "featured": false,
+      "avgRating": 4,
+      "reviewCount": 1,
+      "isDeleted": false,
+      "createdAt": "2026-10-06T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-04",
+      "name": "Walnut Studio Desk Organizer",
+      "slug": "walnut-studio-desk-organizer",
+      "description": "Milled from a single kiln-dried block of American black walnut with divided wells for notebooks, writing tools, and brass clips.",
+      "priceCents": 12800,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg",
+        "/src/assets/images/category_desk_objects_1797656511905.jpg"
+      ],
+      "stock": 15,
+      "sku": "KG-DSK-004",
+      "specs": {
+        "Material": "Oiled American Black Walnut",
+        "Dimensions": "26 × 11 × 8 cm",
+        "Finish": "Hardwax matte oil",
+        "Feet": "Recessed cork pads"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-10-17T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-05",
+      "name": "Meridian Analog Desk Clock",
+      "slug": "meridian-analog-desk-clock",
+      "description": "Silent sweep Japanese quartz movement encased in brushed stainless steel with a high-contrast matte dial free of branding clutter.",
+      "priceCents": 11200,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/category_desk_objects_1797656511905.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg"
+      ],
+      "stock": 2,
+      "sku": "KG-DSK-005",
+      "specs": {
+        "Diameter": "10.5 cm",
+        "Movement": "Silent sweep quartz",
+        "Power": "1× AA battery (included)",
+        "Case": "Brushed 316L steel"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-10-24T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-06",
+      "name": "Wool Felt Desk Mat (Large)",
+      "slug": "wool-felt-desk-mat-large",
+      "description": "4mm dense merino-blend wool felt pad that dampens keyboard resonance and warms cold stone or steel work surfaces.",
+      "priceCents": 7800,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/category_desk_objects_1797656511905.jpg"
+      ],
+      "stock": 28,
+      "sku": "KG-DSK-006",
+      "specs": {
+        "Dimensions": "90 × 40 cm",
+        "Thickness": "4 mm",
+        "Color": "Heather Charcoal",
+        "Edge": "Precision die-cut"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-01T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-07",
+      "name": "Coiled Aviator USB-C Cable",
+      "slug": "coiled-aviator-usb-c-cable",
+      "description": "Double-sleeved matte obsidian coiled keyboard cable with CNC quick-disconnect collar for clean studio routing.",
+      "priceCents": 5400,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/category_desk_objects_1797656511905.jpg"
+      ],
+      "stock": 38,
+      "sku": "KG-DSK-007",
+      "specs": {
+        "CoilLength": "18 cm tight coil",
+        "TotalLength": "1.6 m",
+        "Connector": "USB-C to USB-A",
+        "Shielding": "Braided foil"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-08T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-08",
+      "name": "Pocket Brass Card Case",
+      "slug": "pocket-brass-card-case",
+      "description": "Minimalist spring-tension brass card sleeve built to carry 12 letterpress business cards or 5 everyday payment cards.",
+      "priceCents": 5800,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/category_desk_objects_1797656511905.jpg"
+      ],
+      "stock": 19,
+      "sku": "KG-DSK-008",
+      "specs": {
+        "Material": "Brushed solid brass",
+        "Capacity": "Up to 12 paper cards",
+        "Thickness": "8 mm",
+        "Weight": "42 g"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-16T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-09",
+      "name": "Architectural Grid Notebook Set",
+      "slug": "architectural-grid-notebook-set",
+      "description": "Set of 3 lay-flat thread-sewn A5 notebooks printed with subtle 5mm dot-grid ruling on 120gsm fountain-pen friendly ivory paper.",
+      "priceCents": 3200,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/category_desk_objects_1797656511905.jpg",
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg"
+      ],
+      "stock": 46,
+      "sku": "KG-DSK-009",
+      "specs": {
+        "Quantity": "Pack of 3",
+        "Size": "A5 (148 × 210 mm)",
+        "Pages": "64 pages each",
+        "Paper": "120gsm acid-free"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-11-24T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-10",
+      "name": "Solid Aluminum Monitor Riser",
+      "slug": "solid-aluminum-monitor-riser",
+      "description": "Minimal 6mm bent aluminum display shelf elevating monitors by 8.5 cm while leaving clean stowage beneath for Frame 65 keyboards.",
+      "priceCents": 18500,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/hero_kestrel_studio_1797656508138.jpg",
+        "/src/assets/images/category_desk_objects_1797656511905.jpg"
+      ],
+      "stock": 11,
+      "sku": "KG-DSK-010",
+      "specs": {
+        "Dimensions": "56 × 22 × 8.5 cm",
+        "Load": "Up to 25 kg",
+        "Finish": "Anodized silver",
+        "Pads": "Natural cork feet"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-12-01T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    },
+    {
+      "id": "prd-d-11",
+      "name": "Brass Drafting Ruler 15cm",
+      "slug": "brass-drafting-ruler-15cm",
+      "description": "Laser-etched metric and imperial solid brass scale with a chamfered lifting edge for crisp picking off flat desks.",
+      "priceCents": 3800,
+      "categoryId": "cat-desk",
+      "images": [
+        "/src/assets/images/category_desk_objects_1797656511905.jpg"
+      ],
+      "stock": 27,
+      "sku": "KG-DSK-011",
+      "specs": {
+        "Length": "15 cm / 6 in",
+        "Thickness": "2 mm",
+        "Etching": "Deep acid-etched marks",
+        "Weight": "46 g"
+      },
+      "featured": false,
+      "avgRating": 0,
+      "reviewCount": 0,
+      "isDeleted": false,
+      "createdAt": "2026-12-08T05:09:11.890Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    }
+  ],
+  "carts": [],
+  "orders": [
+    {
+      "id": "ord-seed-1001",
+      "orderNumber": "KG-1001",
+      "userId": "usr-cust-1",
+      "items": [
+        {
+          "productId": "prd-l-01",
+          "name": "Soren Opal Table Lamp",
+          "sku": "KG-LGT-001",
+          "image": "/src/assets/images/category_lighting_lamp_1797656511415.jpg",
+          "priceCents": 24800,
+          "quantity": 1
+        },
+        {
+          "productId": "prd-d-02",
+          "name": "Knurled Brass Bolt Pen",
+          "sku": "KG-DSK-002",
+          "image": "/src/assets/images/category_desk_objects_1797656511905.jpg",
+          "priceCents": 8900,
+          "quantity": 2
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Maya Patel",
+        "line1": "1842 NW Flanders St",
+        "line2": "Apt 302",
+        "city": "Portland",
+        "state": "OR",
+        "postalCode": "97209",
+        "country": "US",
+        "phone": "+1 503 555 0192"
+      },
+      "subtotalCents": 42600,
+      "discountCents": 0,
+      "couponCode": null,
+      "shippingCents": 0,
+      "totalCents": 42600,
+      "status": "delivered",
+      "paymentIntentId": "pi_seed_1001",
+      "paymentMethodSummary": "Visa •••• 4242",
+      "paidAt": "2026-12-07T05:09:11.890Z",
+      "shippedAt": "2026-12-08T05:09:11.890Z",
+      "deliveredAt": "2026-12-10T05:09:11.890Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "createdAt": "2026-12-07T05:09:11.890Z",
+      "updatedAt": "2026-12-10T05:09:11.890Z"
+    },
+    {
+      "id": "ord-seed-1002",
+      "orderNumber": "KG-1002",
+      "userId": "usr-cust-1",
+      "items": [
+        {
+          "productId": "prd-a-01",
+          "name": "Monolith K1 Bookshelf Speaker",
+          "sku": "KG-AUD-001",
+          "image": "/src/assets/images/category_audio_speaker_1797656508967.jpg",
+          "priceCents": 38900,
+          "quantity": 2
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Maya Patel",
+        "line1": "1842 NW Flanders St",
+        "line2": "Apt 302",
+        "city": "Portland",
+        "state": "OR",
+        "postalCode": "97209",
+        "country": "US",
+        "phone": "+1 503 555 0192"
+      },
+      "subtotalCents": 77800,
+      "discountCents": 0,
+      "couponCode": null,
+      "shippingCents": 0,
+      "totalCents": 77800,
+      "status": "delivered",
+      "paymentIntentId": "pi_seed_1002",
+      "paymentMethodSummary": "Visa •••• 4242",
+      "paidAt": "2026-12-10T05:09:11.890Z",
+      "shippedAt": "2026-12-11T05:09:11.890Z",
+      "deliveredAt": "2026-12-13T05:09:11.890Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "createdAt": "2026-12-10T05:09:11.890Z",
+      "updatedAt": "2026-12-13T05:09:11.890Z"
+    },
+    {
+      "id": "ord-seed-1003",
+      "orderNumber": "KG-1003",
+      "userId": "usr-cust-2",
+      "items": [
+        {
+          "productId": "prd-d-01",
+          "name": "Frame 65 Mechanical Keyboard",
+          "sku": "KG-DSK-001",
+          "image": "/src/assets/images/category_desk_objects_1797656511905.jpg",
+          "priceCents": 26500,
+          "quantity": 1
+        },
+        {
+          "productId": "prd-d-03",
+          "name": "Slate Ceramic Catchall Tray",
+          "sku": "KG-DSK-003",
+          "image": "/src/assets/images/category_desk_objects_1797656511905.jpg",
+          "priceCents": 6400,
+          "quantity": 1
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Daniel Brooks",
+        "line1": "734 Lakeview Ave E",
+        "city": "Seattle",
+        "state": "WA",
+        "postalCode": "98102",
+        "country": "US",
+        "phone": "+1 206 555 0134"
+      },
+      "subtotalCents": 32900,
+      "discountCents": 0,
+      "couponCode": null,
+      "shippingCents": 0,
+      "totalCents": 32900,
+      "status": "delivered",
+      "paymentIntentId": "pi_seed_1003",
+      "paymentMethodSummary": "Mastercard •••• 4444",
+      "paidAt": "2026-12-12T05:09:11.890Z",
+      "shippedAt": "2026-12-13T05:09:11.890Z",
+      "deliveredAt": "2026-12-15T05:09:11.890Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "createdAt": "2026-12-12T05:09:11.890Z",
+      "updatedAt": "2026-12-15T05:09:11.890Z"
+    },
+    {
+      "id": "ord-seed-1004",
+      "orderNumber": "KG-1004",
+      "userId": "usr-cust-2",
+      "items": [
+        {
+          "productId": "prd-a-02",
+          "name": "Caldera Reference Headphones",
+          "sku": "KG-AUD-002",
+          "image": "/src/assets/images/product_studio_headphones_1797656512217.jpg",
+          "priceCents": 32900,
+          "quantity": 1
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Daniel Brooks",
+        "line1": "734 Lakeview Ave E",
+        "city": "Seattle",
+        "state": "WA",
+        "postalCode": "98102",
+        "country": "US",
+        "phone": "+1 206 555 0134"
+      },
+      "subtotalCents": 32900,
+      "discountCents": 0,
+      "couponCode": null,
+      "shippingCents": 0,
+      "totalCents": 32900,
+      "status": "shipped",
+      "paymentIntentId": "pi_seed_1004",
+      "paymentMethodSummary": "Visa •••• 4242",
+      "paidAt": "2026-12-16T05:09:11.890Z",
+      "shippedAt": "2026-12-17T05:09:11.890Z",
+      "deliveredAt": null,
+      "cancelledAt": null,
+      "cancelReason": null,
+      "createdAt": "2026-12-16T05:09:11.890Z",
+      "updatedAt": "2026-12-17T05:09:11.890Z"
+    },
+    {
+      "id": "ord-seed-1005",
+      "orderNumber": "KG-1005",
+      "userId": "usr-cust-1",
+      "items": [
+        {
+          "productId": "prd-l-03",
+          "name": "Alder Articulated Task Lamp",
+          "sku": "KG-LGT-003",
+          "image": "/src/assets/images/hero_kestrel_studio_1797656508138.jpg",
+          "priceCents": 31000,
+          "quantity": 1
+        },
+        {
+          "productId": "prd-l-01",
+          "name": "Soren Opal Table Lamp",
+          "sku": "KG-LGT-001",
+          "image": "/src/assets/images/category_lighting_lamp_1797656511415.jpg",
+          "priceCents": 24800,
+          "quantity": 1
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Maya Patel",
+        "line1": "1842 NW Flanders St",
+        "line2": "Apt 302",
+        "city": "Portland",
+        "state": "OR",
+        "postalCode": "97209",
+        "country": "US",
+        "phone": "+1 503 555 0192"
+      },
+      "subtotalCents": 55800,
+      "discountCents": 0,
+      "couponCode": null,
+      "shippingCents": 0,
+      "totalCents": 55800,
+      "status": "paid",
+      "paymentIntentId": "pi_seed_1005",
+      "paymentMethodSummary": "Visa •••• 4242",
+      "paidAt": "2026-12-18T05:09:11.890Z",
+      "shippedAt": null,
+      "deliveredAt": null,
+      "cancelledAt": null,
+      "cancelReason": null,
+      "createdAt": "2026-12-18T05:09:11.890Z",
+      "updatedAt": "2026-12-18T05:09:11.890Z"
+    },
+    {
+      "id": "ord-seed-1006",
+      "orderNumber": "KG-1006",
+      "userId": "usr-cust-2",
+      "items": [
+        {
+          "productId": "prd-d-01",
+          "name": "Frame 65 Mechanical Keyboard",
+          "sku": "KG-DSK-001",
+          "image": "/src/assets/images/category_desk_objects_1797656511905.jpg",
+          "priceCents": 26500,
+          "quantity": 1
+        },
+        {
+          "productId": "prd-d-09",
+          "name": "Architectural Grid Notebook Set",
+          "sku": "KG-DSK-009",
+          "image": "/src/assets/images/category_desk_objects_1797656511905.jpg",
+          "priceCents": 3200,
+          "quantity": 3
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Daniel Brooks",
+        "line1": "734 Lakeview Ave E",
+        "city": "Seattle",
+        "state": "WA",
+        "postalCode": "98102",
+        "country": "US",
+        "phone": "+1 206 555 0134"
+      },
+      "subtotalCents": 36100,
+      "discountCents": 0,
+      "couponCode": null,
+      "shippingCents": 0,
+      "totalCents": 36100,
+      "status": "paid",
+      "paymentIntentId": "pi_seed_1006",
+      "paymentMethodSummary": "Visa •••• 4242",
+      "paidAt": "2026-12-19T05:09:11.889Z",
+      "shippedAt": null,
+      "deliveredAt": null,
+      "cancelledAt": null,
+      "cancelReason": null,
+      "createdAt": "2026-12-19T05:09:11.889Z",
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-seed-1",
+      "userId": "usr-cust-1",
+      "userName": "Maya Patel",
+      "productId": "prd-l-01",
+      "rating": 5,
+      "comment": "Even, glare-free light across my entire drafting table. The brass stem finish feels substantial and heavy.",
+      "createdAt": "2026-12-11T05:09:11.890Z",
+      "updatedAt": "2026-12-11T05:09:11.890Z"
+    },
+    {
+      "id": "rev-seed-2",
+      "userId": "usr-cust-1",
+      "userName": "Maya Patel",
+      "productId": "prd-a-01",
+      "rating": 5,
+      "comment": "Remarkable clarity at low desk volume. The woven acoustic grille blends quietly with concrete and oak.",
+      "createdAt": "2026-12-14T05:09:11.890Z",
+      "updatedAt": "2026-12-14T05:09:11.890Z"
+    },
+    {
+      "id": "rev-seed-3",
+      "userId": "usr-cust-2",
+      "userName": "Daniel Brooks",
+      "productId": "prd-d-01",
+      "rating": 5,
+      "comment": "Best acoustic dampening of any 65% aluminum board I have owned. Typing feel out of the box needs no modification.",
+      "createdAt": "2026-12-16T05:09:11.890Z",
+      "updatedAt": "2026-12-16T05:09:11.890Z"
+    },
+    {
+      "id": "rev-seed-4",
+      "userId": "usr-cust-2",
+      "userName": "Daniel Brooks",
+      "productId": "prd-d-03",
+      "rating": 4,
+      "comment": "Lovely matte glaze and weight. Slightly narrower than expected for A5 cards, great for pens and watch.",
+      "createdAt": "2026-12-17T05:09:11.890Z",
+      "updatedAt": "2026-12-17T05:09:11.890Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-1",
+      "code": "SAVE10",
+      "type": "percent",
+      "value": 10,
+      "minOrderCents": 10000,
+      "usageLimit": 500,
+      "usedCount": 12,
+      "expiresAt": "2027-06-19T05:09:11.890Z",
+      "isActive": true
+    },
+    {
+      "id": "cpn-2",
+      "code": "FLAT25",
+      "type": "fixed",
+      "value": 2500,
+      "minOrderCents": 15000,
+      "usageLimit": 200,
+      "usedCount": 8,
+      "expiresAt": "2027-06-19T05:09:11.890Z",
+      "isActive": true
+    },
+    {
+      "id": "cpn-3",
+      "code": "WELCOME15",
+      "type": "percent",
+      "value": 15,
+      "minOrderCents": 5000,
+      "usageLimit": 1000,
+      "usedCount": 41,
+      "expiresAt": "2027-06-19T05:09:11.890Z",
+      "isActive": true
+    }
+  ],
+  "wishlists": [
+    {
+      "userId": "usr-cust-1",
+      "productIds": [
+        "prd-l-02",
+        "prd-a-02"
+      ],
+      "updatedAt": "2026-12-19T05:09:11.889Z"
+    }
+  ],
+  "processedWebhooks": []
+}
