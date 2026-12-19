@@ -49,7 +49,17 @@ See `.env.example` for all configurable variables (`PORT`, `APP_URL`, `JWT_ACCES
 
 ## Scripts
 
-- `npm run dev` — Start Express + Vite full-stack server on port 3000
+- `npm run dev` — Start Express backend + Vite frontend together on `http://localhost:3000`
 - `npm run build` — Build production frontend bundle into `dist/`
+- `npm start` — Run production Express server serving both API and `dist/` on port 3000
 - `npm run lint` — Type-check TypeScript (`tsc --noEmit`)
 - `npm run seed` — Force-reset and re-seed sample data
+
+## Run with Docker Compose
+
+```bash
+docker-compose up --build
+```
+
+Then open `http://localhost:3000`. Store data is persisted in the `kestrel_data` Docker volume, and the database seeds automatically on first startup. You can optionally define variables from `.env.example` before starting.
+
