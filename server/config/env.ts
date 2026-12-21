@@ -10,7 +10,7 @@ const fallbackWebhookSecret = crypto.randomBytes(32).toString('hex');
 
 export const env = {
   NODE_ENV: process.env.NODE_ENV || 'development',
-  PORT: Number(process.env.PORT || 3000),
+  PORT: Number(process.env.PORT || 10000),
   APP_URL: process.env.APP_URL || 'http://localhost:3000',
   JWT_ACCESS_SECRET: process.env.JWT_ACCESS_SECRET || fallbackAccessSecret,
   JWT_REFRESH_SECRET: process.env.JWT_REFRESH_SECRET || fallbackRefreshSecret,
